@@ -4,5 +4,8 @@ teste
 
 
 jkkkkkkasd
+<<<<<<< HEAD
+=======
 develope
 main
+>>>>>>> origin/develop
